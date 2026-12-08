@@ -1,0 +1,22 @@
+<!-- Volta Charge Cup: 5-a-side soccer, keyboard + mouse, offline static files.
+     WASD/arrows move, Shift sprint, Space or click pass, J or right-click shoot,
+     X tackle, P pause, M mute. Pass from your own half to charge the shot. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volta Charge Cup</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #101820; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Volta Charge Cup: a 5-a-side soccer game. Pass before the halfway line to charge your next shot."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
